@@ -41,3 +41,10 @@ Not claimed: mainnet readiness, issued-asset support, escrow, cloud accounts, tr
 
 ## Team introduction
 Nguyen Van Dung (TOPvn) is a Vietnam-based solo builder creating practical crypto payment and verification tools. OrbitPay was built end-to-end for Stellar Hacks: Full Orbit, with a focus on a working Testnet flow judges can verify themselves.
+
+## Filled links (2026-12-18)
+- Demo: https://topvn1111.github.io/orbitpay-stellar/
+- Repository: https://github.com/TOPvn1111/orbitpay-stellar
+- Testnet evidence tx: 4e5ecac1a460b22abe09a51eb456ccb8169b8eec7ff7bb9ea90f749c6e7a5599
+- Explorer: https://stellar.expert/explorer/testnet/tx/4e5ecac1a460b22abe09a51eb456ccb8169b8eec7ff7bb9ea90f749c6e7a5599
+- Video: pending 90-second pitch video
