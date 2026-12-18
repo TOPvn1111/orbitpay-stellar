@@ -96,3 +96,7 @@ OrbitPay is built by Nguyen Van Dung (TOPvn), a Vietnam-based solo builder focus
 ## License
 
 MIT
+
+## Live demo and verified Testnet evidence
+- Demo: https://topvn1111.github.io/orbitpay-stellar/
+- Verified 25 XLM Testnet payment (memo `ORB-8F8BCD80`): https://stellar.expert/explorer/testnet/tx/4e5ecac1a460b22abe09a51eb456ccb8169b8eec7ff7bb9ea90f749c6e7a5599
