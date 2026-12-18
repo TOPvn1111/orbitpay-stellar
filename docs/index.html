@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>OrbitPay — Stellar payment links with verifiable receipts</title>
+<meta name="description" content="Create Stellar payment links and QR codes, then verify payment on Horizon and export a receipt."/>
+<link rel="icon" href="./logo.svg"/>  <script type="module" crossorigin src="./assets/index-VejjxqAW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Chkq1tvs.css">
+</head>
+<body>
+<header><a class="brand" href="#"><img src="./logo.svg" alt=""/> OrbitPay</a><nav><a href="#create">Create invoice</a><a href="#demo">Live testnet demo</a><a href="#how">How it works</a></nav><span class="pill">Stellar Testnet</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">STELLAR HACKS · FULL ORBIT</p><h1>Payment links.<br><span>Receipts anyone can verify.</span></h1>
+<p class="lead">OrbitPay helps creators and freelancers request XLM with a QR code, then proves payment directly from Stellar Horizon — no screenshots, no trust-me bro.</p>
+<div class="actions"><a class="btn primary" href="#demo">▶ Run live testnet payment</a><a class="btn" href="#create">Create an invoice</a></div>
+<div class="stats"><div><b>~5s</b><span>ledger finality</span></div><div><b>0.00001</b><span>XLM base fee</span></div><div><b>100%</b><span>public proof</span></div></div></div>
+<div class="orbit-card"><img src="./logo.svg" class="biglogo" alt="OrbitPay logo"/><h3>Invoice → QR → Horizon proof</h3><p>Every invoice carries a unique memo. OrbitPay matches recipient, amount, asset and memo before marking it paid.</p><code id="heroMemo">ORB-••••••••</code></div></section>
+
+<section id="create" class="panel"><div><h2>1 · Create a payment request</h2><p>Use any Stellar public key. OrbitPay never asks for a secret key.</p>
+<label>What is this for?<input id="title" value="Logo design — final delivery"/></label>
+<label>Amount (XLM)<input id="amount" type="number" min="0.0000001" step="0.0000001" value="25"/></label>
+<label>Recipient public key<input id="recipient" placeholder="G..." autocomplete="off"/></label>
+<div class="row"><button id="make" class="btn primary">Create payment link + QR</button><button id="sample" class="btn">Use demo recipient</button></div>
+<p id="formError" class="error"></p></div>
+<div class="invoice" id="invoiceBox"><p class="muted">Your invoice will appear here.</p></div></section>
+
+<section id="demo" class="panel dark"><div><h2>2 · Prove it on Stellar Testnet</h2><p>One click creates two throwaway testnet accounts, funds them with Friendbot, sends a real testnet XLM payment with the invoice memo, then verifies it through Horizon.</p>
+<ul><li>✓ Real Stellar transaction — not a mock</li><li>✓ Secret keys stay in memory and are discarded</li><li>✓ Testnet XLM only, no real money</li></ul>
+<button id="runDemo" class="btn primary">▶ Run full payment + verification</button></div>
+<div><ol id="steps" class="steps"><li>Waiting to start…</li></ol><div id="proof"></div></div></section>
+
+<section id="how"><h2>How OrbitPay works</h2><div class="grid">
+<article><b>01 · Request</b><p>Creator enters amount and public key. OrbitPay generates a unique memo and SEP-7 payment URI.</p></article>
+<article><b>02 · Pay</b><p>Client scans the QR or opens the payment link in a Stellar wallet.</p></article>
+<article><b>03 · Verify</b><p>OrbitPay queries Horizon and matches recipient, native XLM amount and memo.</p></article>
+<article><b>04 · Receipt</b><p>Export a JSON receipt with transaction hash and explorer link for accounting or disputes.</p></article></div></section>
+
+<section class="panel"><div><h2>Saved invoices</h2><p>Stored only in this browser.</p></div><div id="saved"></div></section>
+</main>
+<footer>OrbitPay · Built for Stellar Hacks: Full Orbit · Testnet demo — never enter a mainnet secret key.</footer></body></html>
